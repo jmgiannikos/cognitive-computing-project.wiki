@@ -10,5 +10,7 @@ Metriken (Werden wie folgt in GridEnv gespeichert)
 
 Direction (Wird wie folgt im GridEnv gespeichert)
 * wird in variable `facing_direction` gespeichert (werte: NORTH, SOUTH, WEST, EAST wie sie als globale vars definiert sind)
+
 ## Pipeline - Agent
 ## Pipeline - Grid Environment
+* initialize_agent erhält ein weiteres argument `agent_facing` welches die default position überschreiben kann (Tupel welches den Konventionen von NORTH, SOUTH, EAST, WEST folgt)
