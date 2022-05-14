@@ -13,4 +13,4 @@ Direction (Wird wie folgt im GridEnv gespeichert)
 
 ## Pipeline - Agent
 ## Pipeline - Grid Environment
-* initialize_agent erhält ein weiteres argument `agent_facing` welches die default position überschreiben kann (Tupel welches den Konventionen von NORTH, SOUTH, EAST, WEST folgt)
+* `initialize_agent` erhält ein weiteres argument `agent_facing` welches die default position überschreiben kann (Tupel welches den Konventionen von NORTH, SOUTH, EAST, WEST folgt)
